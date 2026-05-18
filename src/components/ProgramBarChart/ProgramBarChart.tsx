@@ -31,8 +31,9 @@ export function ProgramBarChart() {
       style={{
         width: "100%",
         height: 600,
-        background: "#fff",
+        background: "#ffffff",
         borderRadius: 20,
+        padding: 16,
       }}
     />
   );
